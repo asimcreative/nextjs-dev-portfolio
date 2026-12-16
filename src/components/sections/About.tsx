@@ -8,7 +8,7 @@ export function About({ about }: { about: AboutContent }) {
   return (
     <Section id="about" eyebrow="About" title={about.heading}>
       <div className="grid items-start gap-12 lg:grid-cols-[0.85fr_1.15fr]">
-        <div data-reveal className="relative mx-auto w-full max-w-sm lg:mx-0">
+        <div data-reveal className="relative mx-auto w-[calc(100%-1.5rem)] max-w-sm lg:mx-0">
           <div aria-hidden="true" className="absolute -inset-3 rotate-3 rounded-[2rem] bg-gradient-to-br from-brand-bright/40 to-brand-deep/10" />
           <Image
             src={withBasePath(about.avatar)}
