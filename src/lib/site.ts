@@ -20,3 +20,11 @@ export const TEMPLATE_CREDIT = {
   href: 'https://www.asimsaleem.dev',
   repo: 'https://github.com/asimcreative/nextjs-dev-portfolio',
 };
+
+/**
+ * Base for Next.js metadata. Next adds the base path to file-based metadata
+ * (Open Graph image, icons) itself, so it is removed here to avoid
+ * "/repo/repo/opengraph-image.png".
+ */
+export const metadataBase =
+  basePath && siteUrl.endsWith(basePath) ? `${siteUrl.slice(0, -basePath.length)}/` : `${siteUrl}/`;

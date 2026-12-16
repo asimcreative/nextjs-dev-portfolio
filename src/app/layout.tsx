@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import content from '@/content';
-import { siteUrl } from '@/lib/site';
+import { metadataBase, siteUrl } from '@/lib/site';
 import { themeScript } from '@/components/ThemeToggle';
 import './globals.css';
 
@@ -12,8 +12,8 @@ const { site } = content;
 const title = `${site.name} | ${site.role}`;
 
 export const metadata: Metadata = {
-  // Relative URLs in metadata (Open Graph image, canonical) resolve against this.
-  metadataBase: new URL(`${siteUrl}/`),
+  // File-based metadata (Open Graph image, icons) resolves against this.
+  metadataBase: new URL(metadataBase),
   title: {
     default: title,
     template: `%s | ${site.name}`,
@@ -22,10 +22,10 @@ export const metadata: Metadata = {
   keywords: site.keywords,
   authors: [{ name: site.name }],
   creator: site.name,
-  alternates: { canonical: './' },
+  alternates: { canonical: `${siteUrl}/` },
   openGraph: {
     type: 'website',
-    url: './',
+    url: `${siteUrl}/`,
     siteName: site.name,
     title,
     description: site.description,
