@@ -7,7 +7,8 @@ import type { NextConfig } from 'next';
  * Set NEXT_PUBLIC_BASE_PATH when the site lives in a sub-folder, for example
  * "/nextjs-dev-portfolio" for a GitHub Pages project site.
  */
-const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? '').replace(/\/+$/, '');
+const rawBasePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? '').trim().replace(/^\/+|\/+$/g, '');
+const basePath = rawBasePath ? `/${rawBasePath}` : '';
 
 const nextConfig: NextConfig = {
   output: 'export',
