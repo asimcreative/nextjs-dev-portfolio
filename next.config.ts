@@ -1,0 +1,25 @@
+import type { NextConfig } from 'next';
+
+/**
+ * The site is exported as plain static files (`out/`), so it can be hosted
+ * on GitHub Pages, Netlify, Vercel, S3 or any web server.
+ *
+ * Set NEXT_PUBLIC_BASE_PATH when the site lives in a sub-folder, for example
+ * "/nextjs-dev-portfolio" for a GitHub Pages project site.
+ */
+const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? '').replace(/\/+$/, '');
+
+const nextConfig: NextConfig = {
+  output: 'export',
+  basePath: basePath || undefined,
+  // "/about/" -> "/about/index.html" works on every static host without rewrites.
+  trailingSlash: true,
+  images: {
+    // The default image optimiser needs a server; a static export serves files as-is.
+    unoptimized: true,
+  },
+  reactStrictMode: true,
+  poweredByHeader: false,
+};
+
+export default nextConfig;
