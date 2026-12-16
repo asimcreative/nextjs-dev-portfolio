@@ -1,0 +1,21 @@
+# Changelog
+
+All notable changes to this project are documented here.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
+
+## [1.0.0] - 2026-12-16
+
+### Added
+
+- Single typed content file (`src/content.ts`) driving every section, with sample placeholder data.
+- Hero with a typing role rotator, availability badge, calls to action, stats and a code-style card.
+- About, skills (with optional level meters), experience timeline with auto durations, testimonials, services and contact sections.
+- Project grid with category filters, featured badges and a case study modal built on the native `<dialog>`.
+- Dark and light themes with no flash on load, following the system preference until the visitor chooses.
+- Scroll reveal animations with a single `IntersectionObserver`, fully disabled for `prefers-reduced-motion`.
+- Static export (`output: "export"`) with `NEXT_PUBLIC_BASE_PATH` support for GitHub Pages project sites.
+- SEO: metadata, canonical URL, Open Graph and Twitter cards, Open Graph image, sitemap, robots and Person JSON-LD.
+- Build-time content validation with readable error messages.
+- Unit tests for content helpers using Node's built-in test runner.
+
+[1.0.0]: https://github.com/asimcreative/nextjs-dev-portfolio/releases/tag/v1.0.0
