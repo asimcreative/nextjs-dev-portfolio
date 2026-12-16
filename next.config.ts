@@ -13,6 +13,8 @@ const basePath = rawBasePath ? `/${rawBasePath}` : '';
 const nextConfig: NextConfig = {
   output: 'export',
   basePath: basePath || undefined,
+  // Expose the normalised value so asset helpers agree with the router.
+  env: { NEXT_PUBLIC_BASE_PATH: basePath },
   // "/about/" -> "/about/index.html" works on every static host without rewrites.
   trailingSlash: true,
   images: {

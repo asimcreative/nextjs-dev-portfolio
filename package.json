@@ -2,6 +2,7 @@
   "name": "nextjs-dev-portfolio",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "A fast, accessible developer portfolio template built with Next.js, TypeScript and Tailwind CSS. Edit one file, deploy anywhere as a static site.",
   "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
   "license": "MIT",
@@ -29,7 +30,7 @@
     "start": "npx serve@latest out",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "node --test \"src/**/*.test.ts\""
   },
   "dependencies": {
     "next": "^16.5.2",
@@ -44,10 +45,9 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.2",
     "tailwindcss": "^4.3.5",
-    "typescript": "~5.9",
-    "vitest": "^3.2.7"
+    "typescript": "~5.9"
   },
   "engines": {
-    "node": ">=20.9"
+    "node": ">=22.18"
   }
 }
