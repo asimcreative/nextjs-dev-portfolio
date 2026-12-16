@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720" width="640" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2b24"/><stop offset="1" stop-color="#030807"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00dca0"/><stop offset="1" stop-color="#00a67d"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#00dca0" opacity=".18"/></pattern>
+  </defs>
+  <rect width="640" height="720" fill="url(#bg)"/>
+  <rect width="640" height="720" fill="url(#dots)"/>
+  <circle cx="320" cy="300" r="230" fill="#00dca0" opacity=".08"/>
+  <path d="M120 720c0-140 90-230 200-230s200 90 200 230z" fill="url(#skin)" opacity=".9"/>
+  <circle cx="320" cy="300" r="120" fill="url(#skin)"/>
+  <path d="M206 280c0-80 52-128 118-128 70 0 112 46 112 112-36-10-70-34-90-62-28 40-82 70-140 78z" fill="#030807" opacity=".55"/>
+  <g fill="none" stroke="#030807" stroke-width="7" stroke-linecap="round" opacity=".6"><circle cx="276" cy="318" r="26"/><circle cx="364" cy="318" r="26"/><path d="M302 318h36"/></g>
+  <path d="M290 372q30 22 60 0" fill="none" stroke="#030807" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <text x="320" y="672" text-anchor="middle" font-family="Consolas, monospace" font-size="26" fill="#e6f2ee" opacity=".7">&lt;replace me /&gt;</text>
+</svg>
