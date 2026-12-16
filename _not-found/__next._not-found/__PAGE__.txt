@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"/nextjs-dev-portfolio/_next/static/chunks/2w-g7mgg8qrlu.js"
+3:I[22530,["$2"],"themeScript"]
+4:"/nextjs-dev-portfolio/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+7:"/nextjs-dev-portfolio/_next/static/chunks/2-ue40fbvxqhl.js"
+8:I[22016,["$2","$7"],""]
+f:I[97367,["$4"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+:HL["/nextjs-dev-portfolio/_next/static/chunks/0meqj8u5htosr.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"grid min-h-dvh place-items-center px-6 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"font-mono text-sm font-semibold uppercase tracking-[0.2em] text-accent-fg","children":"404"}],["$","h1",null,{"className":"mt-3 text-4xl font-bold tracking-tight sm:text-5xl","children":"This page wandered off."}],["$","p",null,{"className":"mt-4 text-lg text-muted","children":"The link may be broken, or the page may have moved."}],["$","$L8",null,{"href":"/","className":"mt-8 inline-flex items-center gap-2 rounded-xl bg-accent px-5 py-3 font-semibold text-on-accent transition hover:brightness-110","children":"Back to the homepage"}]]}]}],[["$","script","script-0",{"src":"/nextjs-dev-portfolio/_next/static/chunks/2-ue40fbvxqhl.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
+b:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/nextjs-dev-portfolio/_next/static/chunks/0meqj8u5htosr.css","precedence":"next"}],["$","script","script-0",{"src":"/nextjs-dev-portfolio/_next/static/chunks/2w-g7mgg8qrlu.js","async":true}]],["$","html",null,{"lang":"en","data-theme":"dark","suppressHydrationWarning":true,"className":"XRQmsW_variable m4_cGa_variable","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]}],["$","body",null,{"className":"min-h-dvh font-sans antialiased","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"className":"grid min-h-dvh place-items-center px-6 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"font-mono text-sm font-semibold uppercase tracking-[0.2em] text-accent-fg","children":"404"}],["$","h1",null,{"className":"mt-3 text-4xl font-bold tracking-tight sm:text-5xl","children":"This page wandered off."}],["$","p",null,{"className":"mt-4 text-lg text-muted","children":"The link may be broken, or the page may have moved."}],["$","$L8",null,{"href":"/","className":"mt-8 inline-flex items-center gap-2 rounded-xl bg-accent px-5 py-3 font-semibold text-on-accent transition hover:brightness-110","children":"Back to the homepage"}]]}]}],[]]}]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#030807","media":"(prefers-color-scheme: dark)"}],["$","meta","3",{"name":"theme-color","content":"#f6faf9","media":"(prefers-color-scheme: light)"}],["$","meta","4",{"name":"color-scheme","content":"dark light"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Page not found | Your Name"}],["$","meta","1",{"name":"description","content":"Your Name is a full-stack developer who designs and builds fast, accessible web applications. See selected projects, experience and how to get in touch."}],["$","meta","2",{"name":"author","content":"Your Name"}],["$","meta","3",{"name":"keywords","content":"full-stack developer,web developer,portfolio,React,Next.js,TypeScript,Node.js"}],["$","meta","4",{"name":"creator","content":"Your Name"}],["$","meta","5",{"name":"robots","content":"noindex"}],["$","link","6",{"rel":"canonical","href":"https://asimcreative.github.io/nextjs-dev-portfolio/"}],["$","meta","7",{"property":"og:title","content":"Your Name | Full-stack developer"}],["$","meta","8",{"property":"og:description","content":"Your Name is a full-stack developer who designs and builds fast, accessible web applications. See selected projects, experience and how to get in touch."}],["$","meta","9",{"property":"og:url","content":"https://asimcreative.github.io/nextjs-dev-portfolio/"}],["$","meta","10",{"property":"og:site_name","content":"Your Name"}],["$","meta","11",{"property":"og:locale","content":"en_US"}],["$","meta","12",{"property":"og:image","content":"https://asimcreative.github.io/nextjs-dev-portfolio/opengraph-image.png?opengraph-image.2blzdcevrl3ka.png"}],["$","meta","13",{"property":"og:image:type","content":"image/png"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Your Name, full-stack developer"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Your Name | Full-stack developer"}],["$","meta","20",{"name":"twitter:description","content":"Your Name is a full-stack developer who designs and builds fast, accessible web applications. See selected projects, experience and how to get in touch."}],["$","meta","21",{"name":"twitter:image","content":"https://asimcreative.github.io/nextjs-dev-portfolio/opengraph-image.png?opengraph-image.2blzdcevrl3ka.png"}],"$L17","$L18","$L19","$L1a","$L1b","$L1c"]}]}],null]}],"$L1d"]}],"p":"$@1e","v":null,"s":"$a"}},"u":"$@1f","b":"HCI3ucMHhO4ZHYfGeM5V3"}
+20:I[27201,["$4"],"IconMark"]
+11:null
+17:["$","meta","22",{"name":"twitter:image:alt","content":"Your Name, full-stack developer"}]
+18:["$","meta","23",{"name":"twitter:image:type","content":"image/png"}]
+19:["$","meta","24",{"name":"twitter:image:width","content":"1200"}]
+1a:["$","meta","25",{"name":"twitter:image:height","content":"630"}]
+1b:["$","link","26",{"rel":"icon","href":"/nextjs-dev-portfolio/icon.svg?icon.3pqmhqc0govv3.svg","sizes":"any","type":"image/svg+xml"}]
+1c:["$","$L20","27",{}]
+1d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+a:300
+1f:true
+a:C
+c:"$undefined"
+9:"$undefined"
+1e:"$undefined"
+12:"$undefined"
