@@ -1,5 +1,5 @@
-:HL["/nextjs-dev-portfolio/_next/static/chunks/0meqj8u5htosr.css","style"]
+:HL["/nextjs-dev-portfolio/_next/static/chunks/0lzlprjrbtvrl.css","style"]
 :HL["/nextjs-dev-portfolio/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/nextjs-dev-portfolio/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"HCI3ucMHhO4ZHYfGeM5V3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"HOaczrjDD5dn2GpG1kA9P","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
