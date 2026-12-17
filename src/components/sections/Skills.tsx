@@ -13,7 +13,7 @@ export function Skills({ skills }: { skills: SkillCategory[] }) {
       description="A snapshot of the stack I reach for most. Always learning, never dogmatic."
       className="bg-surface-2/40"
     >
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid gap-5 sm:grid-cols-2 2xl:grid-cols-4">
         {skills.map((category, i) => (
           <article
             key={category.name}

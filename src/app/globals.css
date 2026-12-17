@@ -1,5 +1,10 @@
 @import 'tailwindcss';
 
+/* Full-width page sections with fluid side padding, so wide screens have no empty side areas. */
+@utility px-page {
+  padding-inline: clamp(1rem, 3vw, 3rem);
+}
+
 /* `dark:` utilities follow the data-theme attribute set by the theme toggle. */
 @custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
 

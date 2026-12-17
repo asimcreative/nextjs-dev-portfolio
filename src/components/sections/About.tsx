@@ -7,7 +7,7 @@ import { Section } from '../Section';
 export function About({ about }: { about: AboutContent }) {
   return (
     <Section id="about" eyebrow="About" title={about.heading}>
-      <div className="grid items-start gap-12 lg:grid-cols-[0.85fr_1.15fr]">
+      <div className="grid items-start gap-12 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] xl:grid-cols-[minmax(0,26rem)_minmax(0,1fr)]">
         <div data-reveal className="relative mx-auto w-[calc(100%-1.5rem)] max-w-sm lg:mx-0">
           <div aria-hidden="true" className="absolute -inset-3 rotate-3 rounded-[2rem] bg-gradient-to-br from-brand-bright/40 to-brand-deep/10" />
           <Image
@@ -19,7 +19,7 @@ export function About({ about }: { about: AboutContent }) {
             priority={false}
           />
         </div>
-        <div>
+        <div className="xl:grid xl:grid-cols-2 xl:items-start xl:gap-10">
           <div className="space-y-5 text-lg text-muted text-pretty">
             {about.paragraphs.map((p, i) => (
               <p key={i} data-reveal style={{ '--reveal-delay': `${i * 60}ms` } as React.CSSProperties}>
@@ -27,7 +27,7 @@ export function About({ about }: { about: AboutContent }) {
               </p>
             ))}
           </div>
-          <ul className="mt-9 grid gap-3 sm:grid-cols-2">
+          <ul className="mt-9 grid gap-3 sm:grid-cols-2 xl:mt-0 xl:grid-cols-1">
             {about.highlights.map((h, i) => (
               <li
                 key={h}
