@@ -6,7 +6,7 @@ export function Hero({ hero, site }: { hero: HeroContent; site: SiteConfig }) {
   return (
     <section id="top" aria-labelledby="hero-title" className="relative isolate overflow-hidden">
       <div aria-hidden="true" className="bg-grid absolute inset-0 -z-10 opacity-70" />
-      <div className="mx-auto grid max-w-6xl items-center gap-14 px-4 pb-20 pt-14 sm:px-6 sm:pt-20 lg:grid-cols-[1.25fr_1fr] lg:pb-28 lg:pt-28">
+      <div className="grid items-center gap-14 px-page pb-20 pt-14 sm:pt-20 lg:grid-cols-[1.25fr_1fr] lg:pb-28 lg:pt-28">
         <div>
           {site.availability.open ? (
             <p
@@ -74,7 +74,7 @@ export function Hero({ hero, site }: { hero: HeroContent; site: SiteConfig }) {
         <CodeCard site={site} roles={hero.roles} />
       </div>
 
-      <div className="mx-auto max-w-6xl px-4 pb-6 sm:px-6">
+      <div className="px-page pb-6">
         <dl className="grid grid-cols-1 gap-4 border-t border-line pt-8 sm:grid-cols-3">
           {hero.stats.map((stat, i) => (
             <div key={stat.label} data-reveal style={{ '--reveal-delay': `${i * 80}ms` } as React.CSSProperties} className="flex items-baseline gap-3 sm:block">

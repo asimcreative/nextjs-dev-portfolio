@@ -67,7 +67,7 @@ export function Header({ name, logoText, nav, cta }: HeaderProps) {
       >
         Skip to content
       </a>
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+      <div className="flex h-16 items-center justify-between gap-4 px-page">
         <a href="#top" className="group flex min-w-0 items-center gap-2.5 font-semibold tracking-tight" aria-label={`${name}, back to top`}>
           <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-brand-bright to-brand-deep font-mono text-sm font-bold text-on-accent shadow-[0_8px_24px_-8px] shadow-accent/60 transition-transform group-hover:-rotate-6">
             {logoText}
@@ -114,7 +114,7 @@ export function Header({ name, logoText, nav, cta }: HeaderProps) {
       </div>
 
       <nav id="mobile-menu" aria-label="Mobile" hidden={!open} className="border-t border-line md:hidden">
-        <ul className="mx-auto grid max-w-6xl gap-1 px-4 py-3 sm:px-6">
+        <ul className="grid gap-1 px-page py-3">
           {nav.map((item) => (
             <li key={item.href}>
               <a
