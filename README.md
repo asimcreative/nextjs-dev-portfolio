@@ -1,8 +1,8 @@
-<h1 align="center">Next.js Developer Portfolio</h1>
+<h1 align="center">Next.js Developer Portfolio: free Next.js 16 portfolio template</h1>
 
 <p align="center">
-  A fast, accessible, good-looking developer portfolio you can make your own in an afternoon.<br />
-  Edit <strong>one file</strong>, run one command, deploy anywhere as a static site.
+  Next.js Developer Portfolio is a free, open-source portfolio website template for developers, built with Next.js 16, TypeScript and Tailwind CSS 4, that exports to a static site.<br />
+  Edit <strong>one file</strong>, run one command, deploy anywhere. Built by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>.
 </p>
 
 <p align="center">
@@ -23,6 +23,10 @@
   <img src="https://img.shields.io/badge/output-static_export-00a67d?style=flat-square" alt="Static export" />
   <img src="https://img.shields.io/badge/license-MIT-00a67d?style=flat-square" alt="MIT license" />
 </p>
+
+```bash
+git clone https://github.com/asimcreative/nextjs-dev-portfolio.git my-portfolio && cd my-portfolio && npm install && npm run dev
+```
 
 <p align="center">
   <img src="docs/screenshot-dark.png" alt="Portfolio home page in dark mode: hero with rotating role, stats and a code card" width="900" />
@@ -179,11 +183,29 @@ Copy `out/` to your server's web root (nginx, Apache, cPanel, S3 + CloudFront...
 
 ## FAQ
 
-**Can I add a blog?** Yes. The App Router supports MDX with `@next/mdx`. Add an `app/blog/` route with `generateStaticParams` so each post is exported as a static page. It is left out of the template to keep it lean.
+### Is this Next.js portfolio template free?
 
-**Can I add a contact form?** A static site has no server, so use a form service (Formspree, Basin, Web3Forms...) and point a `<form action>` at it. The default `mailto:` link works everywhere with zero set-up.
+Yes. It is MIT licensed, so you can use it for your own portfolio or for clients. A link back is appreciated but not required.
 
-**Why are images not optimised?** Next.js image optimisation needs a server. Exported sites serve images as-is, so compress them before adding (SVG, WebP or AVIF work great).
+### Does it need a Node.js server to run?
+
+No. `output: "export"` builds plain HTML, CSS and JS into `out/`, so it runs on GitHub Pages, Netlify, Vercel, Cloudflare Pages or any web server. Node.js 22.18 or newer is only needed to build it.
+
+### How do I change the name, projects and links?
+
+Edit [`src/content.ts`](src/content.ts). Every section reads from that one typed file, and the build stops with a clear list if something is wrong, such as a duplicate slug or a bad date.
+
+### Can I add a blog?
+
+Yes. The App Router supports MDX with `@next/mdx`. Add an `app/blog/` route with `generateStaticParams` so each post is exported as a static page. It is left out of the template to keep it lean.
+
+### Can I add a contact form?
+
+A static site has no server, so use a form service (Formspree, Basin, Web3Forms...) and point a `<form action>` at it. The default `mailto:` link works everywhere with zero set-up.
+
+### Why are images not optimised?
+
+Next.js image optimisation needs a server. Exported sites serve images as-is, so compress them before adding (SVG, WebP or AVIF work great).
 
 ## Contributing
 
