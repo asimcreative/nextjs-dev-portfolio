@@ -16,6 +16,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/asimcreative/nextjs-dev-portfolio/actions/workflows/ci.yml"><img src="https://github.com/asimcreative/nextjs-dev-portfolio/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <img src="https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs" alt="Next.js 16" />
   <img src="https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript strict" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
@@ -191,6 +192,8 @@ Issues and pull requests are welcome. Before opening a PR:
 ```bash
 npm run lint && npm run typecheck && npm test && npm run build
 ```
+
+CI runs the same four steps on Node.js 22 and 24 for every push and pull request.
 
 Please keep new features optional and driven by `content.ts`, avoid heavy dependencies, and check both themes plus a 360px-wide screen.
 
