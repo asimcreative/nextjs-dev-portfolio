@@ -181,6 +181,18 @@ describe('validateContent', () => {
     assert.match(problems.join('\n'), /end date is before the start date/);
     assert.match(problems.join('\n'), /must be YYYY-MM/);
   });
+
+  it('reports nav links to sections that are hidden because they are empty', () => {
+    const noServices: Content = structuredClone(content);
+    noServices.services = [];
+    assert.ok(noServices.nav.some((n) => n.href === '#services'));
+    const problems = validateContent(noServices);
+    assert.equal(problems.length, 1);
+    assert.match(problems[0]!, /nav item "Services" links to #services, but services is empty/);
+
+    noServices.nav = noServices.nav.filter((n) => n.href !== '#services');
+    assert.deepEqual(validateContent(noServices), []);
+  });
 });
 
 describe('sample content', () => {

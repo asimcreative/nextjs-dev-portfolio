@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- The content check now fails the build when `nav` links to `#testimonials` or `#services` while that list is empty. Those sections hide themselves when empty, so the menu link led nowhere (the sample nav links to `#services`).
+
 ## [1.0.0] - 2026-12-16
 
 ### Added
