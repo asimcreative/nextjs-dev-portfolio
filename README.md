@@ -90,7 +90,7 @@ Everything visible on the page comes from [`src/content.ts`](src/content.ts). Th
 - **Images** go in `public/`. Replace `public/images/avatar.svg` and the covers in `public/images/projects/` (any format; 16:10 works best for covers), then update the paths.
 - **Social image**: replace `src/app/opengraph-image.png` (1200x630) and its alt text in `opengraph-image.alt.txt`.
 - **Résumé**: drop `resume.pdf` into `public/` and uncomment `resumeUrl` to show a download link in the hero.
-- **Sections** you do not need: remove them from [`src/app/page.tsx`](src/app/page.tsx) and from `nav` in `content.ts`. Empty `testimonials` or `services` arrays hide those sections automatically.
+- **Sections** you do not need: remove them from [`src/app/page.tsx`](src/app/page.tsx) and from `nav` in `content.ts`. Empty `testimonials` or `services` arrays hide those sections automatically; the build stops with a clear message if `nav` still links to a hidden section.
 
 The build checks your content and stops with a clear list if something is off (duplicate slugs, bad dates, links missing `https://`, an invalid email...). `npm test` runs the same checks.
 

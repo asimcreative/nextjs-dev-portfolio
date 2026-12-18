@@ -155,9 +155,18 @@ export function validateContent(content: Content): string[] {
     if (!isUrl(s.href)) problems.push(`site.socials[${i}] (${s.label}) needs a full https:// URL.`);
   });
 
+  // Testimonials and services hide themselves when their list is empty, so a
+  // nav link to them would lead nowhere.
+  const hiddenSections: Record<string, boolean> = {
+    '#testimonials': content.testimonials.length === 0,
+    '#services': content.services.length === 0,
+  };
   for (const link of content.nav) {
     if (!link.href.startsWith('#') && !isUrl(link.href) && !link.href.startsWith('/')) {
       problems.push(`nav item "${link.label}" has an unexpected href "${link.href}".`);
+    } else if (hiddenSections[link.href]) {
+      const list = link.href.slice(1);
+      problems.push(`nav item "${link.label}" links to ${link.href}, but ${list} is empty so that section is not shown. Remove the nav item or add ${list}.`);
     }
   }
 
