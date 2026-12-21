@@ -1,5 +1,6 @@
 import content from '@/content';
 import { validateContent } from '@/lib/content-helpers';
+import { findMissingFiles } from '@/lib/public-files';
 import { siteUrl } from '@/lib/site';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
@@ -15,7 +16,7 @@ import { Services } from '@/components/sections/Services';
 import { Contact } from '@/components/sections/Contact';
 
 // Fail the build early, with a readable message, if content.ts has mistakes.
-const problems = validateContent(content);
+const problems = [...validateContent(content), ...findMissingFiles(content)];
 if (problems.length > 0) {
   throw new Error(`src/content.ts has ${problems.length} problem(s):\n- ${problems.join('\n- ')}`);
 }
