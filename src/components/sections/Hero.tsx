@@ -1,4 +1,5 @@
 import type { HeroContent, SiteConfig } from '@/lib/types';
+import { withBasePath } from '@/lib/content-helpers';
 import { Icon } from '../Icon';
 import { RoleRotator } from '../RoleRotator';
 
@@ -36,20 +37,20 @@ export function Hero({ hero, site }: { hero: HeroContent; site: SiteConfig }) {
 
           <div data-reveal style={{ '--reveal-delay': '140ms' } as React.CSSProperties} className="mt-9 flex flex-wrap items-center gap-3">
             <a
-              href={hero.primaryCta.href}
+              href={withBasePath(hero.primaryCta.href)}
               className="group inline-flex items-center gap-2 rounded-xl bg-accent px-5 py-3 font-semibold text-on-accent shadow-[0_12px_32px_-12px] shadow-accent/70 transition hover:brightness-110"
             >
               {hero.primaryCta.label}
               <Icon name="arrow-right" className="size-4 transition-transform group-hover:translate-x-0.5" />
             </a>
             <a
-              href={hero.secondaryCta.href}
+              href={withBasePath(hero.secondaryCta.href)}
               className="inline-flex items-center gap-2 rounded-xl border border-line-strong bg-surface px-5 py-3 font-semibold transition hover:border-accent"
             >
               {hero.secondaryCta.label}
             </a>
             {site.resumeUrl ? (
-              <a href={site.resumeUrl} className="inline-flex items-center gap-2 px-2 py-3 font-semibold text-muted hover:text-fg" download>
+              <a href={withBasePath(site.resumeUrl)} className="inline-flex items-center gap-2 px-2 py-3 font-semibold text-muted hover:text-fg" download>
                 <Icon name="download" className="size-4" /> Résumé
               </a>
             ) : null}

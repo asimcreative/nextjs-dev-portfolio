@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import type { Link } from '@/lib/types';
+import { withBasePath } from '@/lib/content-helpers';
 import { Icon } from './Icon';
 import { ThemeToggle } from './ThemeToggle';
 
@@ -80,7 +81,7 @@ export function Header({ name, logoText, nav, cta }: HeaderProps) {
             {nav.map((item) => (
               <li key={item.href}>
                 <a
-                  href={item.href}
+                  href={withBasePath(item.href)}
                   aria-current={active === item.href ? 'location' : undefined}
                   className="rounded-lg px-3 py-2 text-sm font-medium text-muted transition hover:text-fg aria-[current=location]:text-accent-fg"
                 >
@@ -94,7 +95,7 @@ export function Header({ name, logoText, nav, cta }: HeaderProps) {
         <div className="flex items-center gap-2">
           <ThemeToggle />
           <a
-            href={cta.href}
+            href={withBasePath(cta.href)}
             className="hidden rounded-xl bg-accent px-4 py-2.5 text-sm font-semibold text-on-accent transition hover:brightness-110 sm:inline-flex"
           >
             {cta.label}
@@ -118,7 +119,7 @@ export function Header({ name, logoText, nav, cta }: HeaderProps) {
           {nav.map((item) => (
             <li key={item.href}>
               <a
-                href={item.href}
+                href={withBasePath(item.href)}
                 onClick={() => setOpen(false)}
                 aria-current={active === item.href ? 'location' : undefined}
                 className="block rounded-lg px-3 py-3 font-medium text-fg hover:bg-surface-2 aria-[current=location]:text-accent-fg"
@@ -129,7 +130,7 @@ export function Header({ name, logoText, nav, cta }: HeaderProps) {
           ))}
           <li className="pt-2 sm:hidden">
             <a
-              href={cta.href}
+              href={withBasePath(cta.href)}
               onClick={() => setOpen(false)}
               className="block rounded-xl bg-accent px-4 py-3 text-center font-semibold text-on-accent"
             >

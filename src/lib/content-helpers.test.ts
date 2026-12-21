@@ -1,5 +1,6 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import content from '../content.ts';
 import type { Content, Experience, Project } from './types.ts';
 import {
@@ -127,6 +128,20 @@ describe('paths and links', () => {
     assert.equal(withBasePath('/repo/images/a.png', '/repo'), '/repo/images/a.png');
     assert.equal(withBasePath('/images/a.png', ''), '/images/a.png');
     assert.equal(withBasePath('/repository/a.png', '/repo'), '/repo/repository/a.png');
+  });
+
+  it('prefixes links to files and pages of the site', () => {
+    assert.equal(withBasePath('/resume.pdf', '/repo'), '/repo/resume.pdf');
+    assert.equal(withBasePath('/', '/repo'), '/repo/');
+    assert.equal(withBasePath('/uses/#editor', '/repo'), '/repo/uses/#editor');
+  });
+
+  it('is applied to every link that comes from content.ts', () => {
+    for (const file of ['Header.tsx', 'sections/Hero.tsx']) {
+      const source = readFileSync(new URL(`../components/${file}`, import.meta.url), 'utf8');
+      const raw = source.match(/href=\{(?:item|cta|hero\.\w+|site)\.\w+\}/g) ?? [];
+      assert.deepEqual(raw, [], `${file} prints a link without withBasePath()`);
+    }
   });
 
   it('leaves external URLs and anchors alone', () => {

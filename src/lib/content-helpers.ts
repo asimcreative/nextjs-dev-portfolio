@@ -100,8 +100,9 @@ export function normalizeBasePath(basePath: string | undefined): string {
 }
 
 /**
- * Prefix a public asset path with the configured base path. External URLs,
- * data URIs and in-page anchors are returned untouched.
+ * Prefix a public asset path or a link to a page of this site with the
+ * configured base path. External URLs, data URIs and in-page anchors are
+ * returned untouched. Plain `<a href>` needs this; `next/link` adds it itself.
  */
 export function withBasePath(path: string, basePath: string | undefined = process.env.NEXT_PUBLIC_BASE_PATH): string {
   if (!path || /^(?:[a-z][a-z0-9+.-]*:|\/\/|#)/i.test(path)) return path;
