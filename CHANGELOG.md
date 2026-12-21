@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## [1.1.0] - 2026-12-21
 
 ### Fixed
 
@@ -28,4 +28,5 @@ All notable changes to this project are documented here. The format follows [Kee
 - Build-time content validation with readable error messages.
 - Unit tests for content helpers using Node's built-in test runner.
 
+[1.1.0]: https://github.com/asimcreative/nextjs-dev-portfolio/releases/tag/v1.1.0
 [1.0.0]: https://github.com/asimcreative/nextjs-dev-portfolio/releases/tag/v1.0.0

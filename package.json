@@ -1,6 +1,6 @@
 {
   "name": "nextjs-dev-portfolio",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "A fast, accessible developer portfolio template built with Next.js, TypeScript and Tailwind CSS. Edit one file, deploy anywhere as a static site.",
