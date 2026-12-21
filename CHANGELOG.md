@@ -9,6 +9,10 @@ All notable changes to this project are documented here. The format follows [Kee
 - The content check now fails the build when `nav` links to `#testimonials` or `#services` while that list is empty. Those sections hide themselves when empty, so the menu link led nowhere (the sample nav links to `#services`).
 - Navigation, call-to-action and résumé links that point at a file or page of the site (`/resume.pdf`, `/uses/`) now include `NEXT_PUBLIC_BASE_PATH`. On a GitHub Pages project site they pointed at the root of the domain and gave a 404.
 
+### Added
+
+- The content check also looks for the avatar, project covers and résumé in `public/`, and stops the build when one is missing or its name differs in upper and lower case. Before, the site was built with a broken image or a dead download link.
+
 ## [1.0.0] - 2026-12-16
 
 ### Added

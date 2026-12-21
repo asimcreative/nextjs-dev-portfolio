@@ -92,7 +92,7 @@ Everything visible on the page comes from [`src/content.ts`](src/content.ts). Th
 - **Résumé**: drop `resume.pdf` into `public/` and uncomment `resumeUrl` to show a download link in the hero.
 - **Sections** you do not need: remove them from [`src/app/page.tsx`](src/app/page.tsx) and from `nav` in `content.ts`. Empty `testimonials` or `services` arrays hide those sections automatically; the build stops with a clear message if `nav` still links to a hidden section.
 
-The build checks your content and stops with a clear list if something is off (duplicate slugs, bad dates, links missing `https://`, an invalid email...). `npm test` runs the same checks.
+The build checks your content and stops with a clear list if something is off (duplicate slugs, bad dates, links missing `https://`, an invalid email, an image or résumé that is not in `public/`...). `npm test` runs the same checks.
 
 ### 2. Colours and fonts
 
@@ -176,6 +176,8 @@ Copy `out/` to your server's web root (nginx, Apache, cPanel, S3 + CloudFront...
 │       ├── types.ts           # content types
 │       ├── content-helpers.ts # dates, filters, base path, validation
 │       ├── content-helpers.test.ts
+│       ├── public-files.ts    # are the images and résumé in public/?
+│       ├── public-files.test.ts
 │       └── site.ts            # site URL and base path from env
 ├── next.config.ts             # static export, base path, trailing slash
 └── eslint.config.mjs
