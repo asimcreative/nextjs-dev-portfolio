@@ -19,7 +19,7 @@
   <a href="https://github.com/asimcreative/nextjs-dev-portfolio/actions/workflows/ci.yml"><img src="https://github.com/asimcreative/nextjs-dev-portfolio/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <img src="https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs" alt="Next.js 16" />
   <img src="https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript strict" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?style=flat-square" alt="Tailwind CSS 4" />
   <img src="https://img.shields.io/badge/output-static_export-00a67d?style=flat-square" alt="Static export" />
   <img src="https://img.shields.io/badge/license-MIT-00a67d?style=flat-square" alt="MIT license" />
 </p>
@@ -224,5 +224,7 @@ Please keep new features optional and driven by `content.ts`, avoid heavy depend
 ## License
 
 [MIT](LICENSE) © 2026 Muhammad Asim Saleem. Use it for your own portfolio or your clients'; a link back is appreciated but not required.
+
+Not affiliated with or endorsed by Vercel or Tailwind Labs. Next.js and Tailwind CSS are trademarks of their respective owners.
 
 <p align="center"><sub>Built by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a></sub></p>
